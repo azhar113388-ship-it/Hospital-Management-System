@@ -1,0 +1,3 @@
+.streamlit/secrets.toml
+hospital.db
+__pycache__/
